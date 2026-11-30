@@ -1,5 +1,6 @@
 #!/bin/bash
 # rive-mac-setup.sh
+# Created by Ishaan Gupta (https://github.com/ishaaanbtw/Rive-Claude-Setup)
 # Sets up a Mac to build Rive animations with Claude Code, fully automatically.
 # No questions asked. It explains each step as it goes.
 # Safe to run again: every step checks first and skips what is already done.
@@ -29,7 +30,7 @@ while [ $# -gt 0 ]; do
     --no-hook) SKIP="$SKIP hook " ;;
     --no-preview) OPEN_PREVIEW=0 ;;
     --yes|-y) ;;  # kept for compatibility: the script never asks anything
-    --help|-h) sed -n '2,12p' "$0"; exit 0 ;;
+    --help|-h) sed -n '2,13p' "$0"; exit 0 ;;
     *) echo "Unknown option: $1"; exit 2 ;;
   esac
   shift
@@ -94,7 +95,10 @@ nvm_lts() { set +u; nvm install --lts; local r=$?; set -u; return $r; }
 
 # ---------- start ----------
 echo "=== rive-mac-setup $(date) ===" >>"$LOG"
-if [ "$(uname -s)" != "Darwin" ]; then fail "This script is for macOS only."; exit 1; fi
+if [ "$(uname -s)" != "Darwin" ]; then fail "This script is for macOS only. On Windows, use rive-windows-setup.ps1."; exit 1; fi
+if [ "$(uname -m)" != "arm64" ] && [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" != "1" ]; then
+  fail "The Rive CLI only runs on Apple Silicon Macs (M1 or newer). This Mac has an Intel chip."; exit 1
+fi
 if [ -z "$ONLY" ]; then
 printf '\033[1mSetting up Rive + Claude Code on this Mac\033[0m\n'
 printf '  macOS %s (%s). Projects folder: %s\n' "$(sw_vers -productVersion 2>/dev/null)" "$(uname -m)" "$WORKSPACE"
