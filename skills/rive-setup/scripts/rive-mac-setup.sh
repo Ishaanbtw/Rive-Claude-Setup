@@ -1,6 +1,6 @@
 #!/bin/bash
 # rive-mac-setup.sh
-# Created by Ishaan Gupta (https://github.com/ishaaanbtw/Rive-Claude-Setup)
+# Created by Ishaan Gupta (https://github.com/Ishaanbtw/Rive-Claude-Setup)
 # Sets up a Mac to build Rive animations with Claude Code, fully automatically.
 # No questions asked. It explains each step as it goes.
 # Safe to run again: every step checks first and skips what is already done.

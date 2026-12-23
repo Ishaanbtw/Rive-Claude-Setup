@@ -5,7 +5,7 @@ description: Set up a Mac or Windows PC from scratch to build Rive animations wi
 
 # Rive + Claude Code setup (Mac and Windows)
 
-Created by Ishaan Gupta. Source: https://github.com/ishaaanbtw/Rive-Claude-Setup
+Created by Ishaan Gupta. Source: https://github.com/Ishaanbtw/Rive-Claude-Setup
 
 This skill takes a computer from nothing to a working Rive workflow. When it's done, the user opens Claude Code, describes an animation in plain language, and watches it build in the Rive preview window next to the chat. They never have to open the Rive Editor.
 
@@ -55,7 +55,7 @@ If you can run commands on their Mac or Windows PC (Claude Code, including the d
    > Setting up Rive for you. I'll install the Rive CLI, the Rive skills for Claude, an automatic preview window and a projects folder, then run a quick test. It takes 2 to 5 minutes and you don't need to do anything. I'll update you as each part finishes.
 2. **Get the script**, using the first source that works:
    1. Copy it from this skill's `scripts/` folder (next to this SKILL.md).
-   2. Download it from `https://raw.githubusercontent.com/ishaaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/<script name>`.
+   2. Download it from `https://raw.githubusercontent.com/Ishaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/<script name>`.
    3. Write the backup copy at the bottom of this file, exactly as given.
 
    Save it to:
@@ -91,12 +91,12 @@ If you can run commands on their Mac or Windows PC (Claude Code, including the d
 
    **Mac:** open Terminal (Cmd+Space, type "Terminal", Enter), paste and press Enter:
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/ishaaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-mac-setup.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/Ishaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-mac-setup.sh | bash
    ```
 
    **Windows:** open PowerShell (Start menu, type "PowerShell", Enter; no admin needed), paste and press Enter:
    ```powershell
-   irm https://raw.githubusercontent.com/ishaaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-windows-setup.ps1 | iex
+   irm https://raw.githubusercontent.com/Ishaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-windows-setup.ps1 | iex
    ```
 
    Tell them to watch it work. It never asks a question.
@@ -159,7 +159,7 @@ Use these only if the bundled file and the download both fail. Write them exactl
 ```bash
 #!/bin/bash
 # rive-mac-setup.sh
-# Created by Ishaan Gupta (https://github.com/ishaaanbtw/Rive-Claude-Setup)
+# Created by Ishaan Gupta (https://github.com/Ishaanbtw/Rive-Claude-Setup)
 # Sets up a Mac to build Rive animations with Claude Code, fully automatically.
 # No questions asked. It explains each step as it goes.
 # Safe to run again: every step checks first and skips what is already done.
@@ -509,7 +509,7 @@ exit "$FAILED"
 
 ```powershell
 # rive-windows-setup.ps1
-# Created by Ishaan Gupta (https://github.com/ishaaanbtw/Rive-Claude-Setup)
+# Created by Ishaan Gupta (https://github.com/Ishaanbtw/Rive-Claude-Setup)
 # Sets up a Windows PC to build Rive animations with Claude Code, fully automatically.
 # No questions asked. It explains each step as it goes.
 # Safe to run again: every step checks first and skips what is already done.

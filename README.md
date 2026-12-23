@@ -1,6 +1,6 @@
 # Rive + Claude Setup
 
-Created by **[Ishaan Gupta](https://github.com/ishaaanbtw)**.
+Created by **[Ishaan Gupta](https://github.com/Ishaanbtw)**.
 
 Build [Rive](https://rive.app) animations by describing them to Claude, and watch them come to life in a live preview window next to the chat. You don't need to open the Rive Editor or know any code.
 
@@ -13,13 +13,13 @@ This repo is a Claude skill that sets up your computer for you. It installs the 
 
 > **Requirements:** a Claude Pro, Max, Team or Enterprise plan, since the setup uses Claude Code. The Rive CLI doesn't run on Intel Macs.
 >
-> **Windows is in beta.** It hasn't been tested on a real PC yet. If something breaks, please [open an issue](https://github.com/ishaaanbtw/Rive-Claude-Setup/issues) with a screenshot.
+> **Windows is in beta.** It hasn't been tested on a real PC yet. If something breaks, please [open an issue](https://github.com/Ishaanbtw/Rive-Claude-Setup/issues) with a screenshot.
 
 ## Install (pick one)
 
 ### 1. Upload the skill to the Claude app
 
-1. Download **[rive-setup.zip](https://github.com/ishaaanbtw/Rive-Claude-Setup/raw/HEAD/rive-setup.zip)**.
+1. Download **[rive-setup.zip](https://github.com/Ishaanbtw/Rive-Claude-Setup/raw/HEAD/rive-setup.zip)**.
 2. In Claude, go to **Settings > Capabilities > Skills** (the exact menu may vary) and upload the zip.
 3. Start a new chat and say: **"Set up Rive on my computer"**.
 
@@ -28,7 +28,7 @@ In the Code tab of the Claude desktop app, Claude does the whole setup for you. 
 ### 2. Claude Code command
 
 ```bash
-npx skills add ishaaanbtw/Rive-Claude-Setup -g -a claude-code -y
+npx skills add Ishaanbtw/Rive-Claude-Setup -g -a claude-code -y
 ```
 
 Then open Claude Code and say **"Set up Rive on my computer"**.
@@ -38,13 +38,13 @@ Then open Claude Code and say **"Set up Rive on my computer"**.
 **Mac:** open Terminal (Cmd+Space, type "Terminal", press Enter), paste this and press Enter:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ishaaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-mac-setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Ishaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-mac-setup.sh | bash
 ```
 
 **Windows:** open PowerShell (Start menu, type "PowerShell", press Enter; no admin needed), paste this and press Enter:
 
 ```powershell
-irm https://raw.githubusercontent.com/ishaaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-windows-setup.ps1 | iex
+irm https://raw.githubusercontent.com/Ishaanbtw/Rive-Claude-Setup/HEAD/skills/rive-setup/scripts/rive-windows-setup.ps1 | iex
 ```
 
 It takes 2 to 5 minutes, explains each step as it goes, and never asks you anything.
@@ -103,6 +103,6 @@ Next time, open the project's own folder (like `Documents/Rive/loading-dots`) an
 
 ## Author
 
-Created and maintained by **[Ishaan Gupta](https://github.com/ishaaanbtw)**. If this helped you, a star on the repo is appreciated.
+Created and maintained by **[Ishaan Gupta](https://github.com/Ishaanbtw)**. If this helped you, a star on the repo is appreciated.
 
 Not affiliated with Rive or Anthropic. Released under the MIT License, © 2026 Ishaan Gupta.
